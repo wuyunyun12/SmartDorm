@@ -57,7 +57,7 @@ entry/src/main/resources/base/profile/main_pages.json   # 页面路由注册
 ## 六、运行截图与录屏
 
 - 运行截图：见仓库 `screenshots/` 目录（主页面、规则编排页面）。
-- 操作录屏：【请在此处填写实际运行录屏链接，如 GitHub 附件视频或网盘链接】。
+- 操作录屏：百度网盘链接：https://pan.baidu.com/s/1AjawH0S7OdryvMXpmTeyfw?pwd=xgxc
 
 ## 七、Git 提交说明
 
